@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Kudfos Auto Repair</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <svg width="240" height="70" viewBox="0 0 400 120">
+        <rect width="400" height="120" rx="15" fill="#1e1e1e"/>
+        <g transform="translate(20, 20)">
+            <circle cx="40" cy="40" r="22" fill="#ffbd00"/>
+            <circle cx="40" cy="40" r="12" fill="#1e1e1e"/>
+        </g>
+        <text x="110" y="55" font-size="38" font-family="Arial Black" fill="#ffbd00">
+            K U D F O S
+        </text>
+        <text x="113" y="85" font-size="18" fill="#fff">
+            Auto Repair
+        </text>
+    </svg>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Book Now</a>
+</nav>
+
+<section>
+    <h2>Book an Appointment</h2>
+
+    <form action="mailto:your-email@example.com" method="POST" enctype="text/plain">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <input type="text" name="service" placeholder="Requested Service" required>
+        <textarea name="message" rows="5" placeholder="Describe your car issue"></textarea>
+        <button type="submit">Send Booking Request</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 Kudfos Auto Repair
+</footer>
+
+</body>
+</html>
